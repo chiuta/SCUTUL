@@ -7,7 +7,7 @@
   "color": "#37474f",
   "data": "https://chiuta.ro/vatra-date/scutul/",
   "tag": "vatra-scutul",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "fields": {
     "emergency": "Urgență",
     "amenity": "Tip",
