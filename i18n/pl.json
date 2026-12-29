@@ -1,0 +1,50 @@
+{
+ "tagline": "dokąd iść w nagłym wypadku",
+ "singular": "Miejsce ratunkowe",
+ "fields": {
+  "emergency": "Ratunkowe",
+  "amenity": "Typ",
+  "opening_hours": "Godziny",
+  "phone": "Telefon",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Jest na miejscu",
+  "blocked": "🚧 Niedostępne",
+  "missing": "❌ Nie ma"
+ },
+ "landing": {
+  "headline": "Dokąd iść, gdy to ważne?",
+  "lead": "Punkty zbiórki, szpitale i straż pożarna w Rumunii znane w OpenStreetMap. Sprawdź, zanim będą potrzebne.",
+  "cards": [
+   [
+    "📍",
+    "Przygotuj się wcześniej",
+    "Wybierz teraz miejsce spotkania rodziny i raz otwórz swoją okolicę, aby punkty zostały w telefonie."
+   ],
+   [
+    "🚒",
+    "Szpitale i straż pożarna",
+    "Osobne filtry, trasa jednym dotknięciem."
+   ]
+  ],
+  "faq": [
+   [
+    "Czy są tu oficjalne schrony obrony cywilnej?",
+    "Nie. Oficjalna lista nie jest jeszcze uwzględniona, a w OpenStreetMap jest ich bardzo mało. Zapytaj w urzędzie gminy lub w okręgowym inspektoracie ds. sytuacji nadzwyczajnych."
+   ]
+  ]
+ },
+ "notice": "Nagły wypadek: zadzwoń pod 112. Mapa jest niekompletna i nie zastępuje oficjalnych poleceń (RO-Alert).",
+ "values": {
+  "yes": "tak",
+  "assembly_point": "punkt zbiórki",
+  "hospital": "szpital",
+  "fire_station": "straż pożarna"
+ },
+ "filters": {
+  "adunare": "Punkty zbiórki",
+  "spital": "🏥 Szpitale",
+  "pompieri": "🚒 Straż pożarna"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "tagline": "dove andare in caso di emergenza",
+ "singular": "Luogo di emergenza",
+ "fields": {
+  "emergency": "Emergenza",
+  "amenity": "Tipo",
+  "opening_hours": "Orari",
+  "phone": "Telefono",
+  "operator": "Gestore"
+ },
+ "reports": {
+  "ok": "✅ C’è",
+  "blocked": "🚧 Non accessibile",
+  "missing": "❌ Non c’è"
+ },
+ "landing": {
+  "headline": "Dove vai quando serve davvero?",
+  "lead": "Punti di raccolta, ospedali e caserme dei vigili del fuoco in Romania noti a OpenStreetMap. Guarda prima di averne bisogno.",
+  "cards": [
+   [
+    "📍",
+    "Preparati prima",
+    "Scegli ora un punto d’incontro per la famiglia e apri una volta la tua zona, così i punti restano sul telefono."
+   ],
+   [
+    "🚒",
+    "Ospedali e pompieri",
+    "Filtri separati, indicazioni con un tocco."
+   ]
+  ],
+  "faq": [
+   [
+    "Ci sono i rifugi ufficiali della protezione civile?",
+    "No. L’elenco ufficiale non è ancora incluso e OpenStreetMap ne ha pochissimi. Chiedi al municipio o all’ispettorato distrettuale per le emergenze."
+   ]
+  ]
+ },
+ "notice": "Emergenza: chiama il 112. La mappa è incompleta e non sostituisce le indicazioni ufficiali (RO-Alert).",
+ "values": {
+  "yes": "sì",
+  "assembly_point": "punto di raccolta",
+  "hospital": "ospedale",
+  "fire_station": "vigili del fuoco"
+ },
+ "filters": {
+  "adunare": "Punti di raccolta",
+  "spital": "🏥 Ospedali",
+  "pompieri": "🚒 Vigili del fuoco"
+ }
+}

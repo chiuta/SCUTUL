@@ -1,0 +1,50 @@
+{
+ "tagline": "kaj te ʒas ande urʒènca",
+ "singular": "Urʒèncaqo than",
+ "fields": {
+  "emergency": "Urʒènca",
+  "amenity": "Tipo",
+  "opening_hours": "Programo",
+  "phone": "Telefono",
+  "operator": "Operatori"
+ },
+ "reports": {
+  "ok": "✅ Si othe",
+  "blocked": "🚧 Naśti aresel pes",
+  "missing": "❌ Naj othe"
+ },
+ "landing": {
+  "headline": "Kaj ʒas kana trubul?",
+  "lead": "Kidimasqe thana, spitalur thaj jagarenqe stàcie ande Rumùnia prinʒarde katar OpenStreetMap. Dikh anglal so trubul tuqe.",
+  "cards": [
+   [
+    "📍",
+    "Lasar tut anglal",
+    "Alosar akana jekh than kaj te maladǒl i familia thaj phuter jekhvar ćiro than, kaj e punktur te aćhen po telefono."
+   ],
+   [
+    "🚒",
+    "Spitalur thaj jagarenqe stàcie",
+    "Ulavde filtrur, o drom jekhe pićimnaça."
+   ]
+  ],
+  "faq": [
+   [
+    "Si vi e oficiale garavimasqe thana e sivilno protekciaqe?",
+    "Na. I oficiàlno lìsta inke naj andre thaj ande OpenStreetMap si but xari. Puć i primària vaj o ʒudecosqo urʒèncaqo inspektorato."
+   ]
+  ]
+ },
+ "notice": "Urʒènca: akhar 112. I harta naj pherdi thaj na lel o than e oficiale phenimatenqo (RO-Alert).",
+ "values": {
+  "yes": "va",
+  "assembly_point": "kidimasqo than",
+  "hospital": "spitàli",
+  "fire_station": "jagarenqi stàcia"
+ },
+ "filters": {
+  "adunare": "Kidimasqe thana",
+  "spital": "🏥 Spitalur",
+  "pompieri": "🚒 Jagară"
+ }
+}

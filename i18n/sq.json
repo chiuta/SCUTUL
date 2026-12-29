@@ -1,0 +1,50 @@
+{
+ "tagline": "ku të shkosh në rast urgjence",
+ "singular": "Vend urgjence",
+ "fields": {
+  "emergency": "Urgjenca",
+  "amenity": "Lloji",
+  "opening_hours": "Orari",
+  "phone": "Telefoni",
+  "operator": "Operatori"
+ },
+ "reports": {
+  "ok": "✅ Është aty",
+  "blocked": "🚧 I paqasshëm",
+  "missing": "❌ S'është aty"
+ },
+ "landing": {
+  "headline": "Ku shkon kur ka rëndësi?",
+  "lead": "Pikat e grumbullimit, spitalet dhe stacionet zjarrfikëse në Rumani që njihen nga OpenStreetMap. Shikoji para se të të duhen.",
+  "cards": [
+   [
+    "📍",
+    "Përgatitu më parë",
+    "Zgjidh tani një vend takimi për familjen dhe hape një herë zonën tënde, që pikat të mbeten në telefon."
+   ],
+   [
+    "🚒",
+    "Spitale dhe zjarrfikës",
+    "Filtra më vete, udhëzimet e rrugës me një prekje."
+   ]
+  ],
+  "faq": [
+   [
+    "A përfshihen strehimoret zyrtare të mbrojtjes civile?",
+    "Jo. Lista zyrtare nuk është përfshirë ende dhe OpenStreetMap ka shumë pak. Pyet bashkinë ose inspektoratin e qarkut për situata emergjente."
+   ]
+  ]
+ },
+ "notice": "Urgjencë: telefono 112. Harta është e paplotë dhe nuk zëvendëson udhëzimet zyrtare (RO-Alert).",
+ "values": {
+  "yes": "po",
+  "assembly_point": "pikë grumbullimi",
+  "hospital": "spital",
+  "fire_station": "stacion zjarrfikës"
+ },
+ "filters": {
+  "adunare": "Pika grumbullimi",
+  "spital": "🏥 Spitale",
+  "pompieri": "🚒 Zjarrfikës"
+ }
+}

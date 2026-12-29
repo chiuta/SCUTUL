@@ -1,0 +1,50 @@
+{
+ "tagline": "quo eas in periculo",
+ "singular": "Locus subsidiarius",
+ "fields": {
+  "emergency": "Subsidium",
+  "amenity": "Genus",
+  "opening_hours": "Horae",
+  "phone": "Telephonum",
+  "operator": "Curator"
+ },
+ "reports": {
+  "ok": "✅ Adest",
+  "blocked": "🚧 Adiri non potest",
+  "missing": "❌ Non adest"
+ },
+ "landing": {
+  "headline": "Quo is cum res urget?",
+  "lead": "Loci conveniendi, valetudinaria et stationes vigilum ignis in Romania quae OpenStreetMap novit. Inspice antequam opus sit.",
+  "cards": [
+   [
+    "📍",
+    "Praepara mature",
+    "Elige nunc locum familiae conveniendi et regionem tuam semel aperi ut puncta in telephono maneant."
+   ],
+   [
+    "🚒",
+    "Valetudinaria et vigiles",
+    "Cribra propria, via uno tactu."
+   ]
+  ],
+  "faq": [
+   [
+    "Suntne perfugia publica tutelae civilis inclusa?",
+    "Minime. Index publicus nondum inclusus est et OpenStreetMap paucissima habet. Curiam aut officium comitatus de casibus urgentibus interroga."
+   ]
+  ]
+ },
+ "notice": "In periculo: voca 112. Tabula imperfecta est nec praecepta publica (RO-Alert) supplet.",
+ "values": {
+  "yes": "ita",
+  "assembly_point": "locus conveniendi",
+  "hospital": "valetudinarium",
+  "fire_station": "statio vigilum"
+ },
+ "filters": {
+  "adunare": "Loci conveniendi",
+  "spital": "🏥 Valetudinaria",
+  "pompieri": "🚒 Vigiles"
+ }
+}

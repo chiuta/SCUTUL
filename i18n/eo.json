@@ -1,0 +1,50 @@
+{
+ "tagline": "kien iri en krizo",
+ "singular": "Kriza loko",
+ "fields": {
+  "emergency": "Krizo",
+  "amenity": "Speco",
+  "opening_hours": "Horaro",
+  "phone": "Telefono",
+  "operator": "Funkciiganto"
+ },
+ "reports": {
+  "ok": "✅ Ĝi estas tie",
+  "blocked": "🚧 Nealirebla",
+  "missing": "❌ Ne estas tie"
+ },
+ "landing": {
+  "headline": "Kien vi iros, kiam gravos?",
+  "lead": "Kolektiĝejoj, hospitaloj kaj fajrobrigadejoj en Rumanio konataj de OpenStreetMap. Rigardu antaŭ ol vi bezonos.",
+  "cards": [
+   [
+    "📍",
+    "Preparu vin frue",
+    "Elektu nun familian renkontiĝejon kaj malfermu vian areon unufoje, por ke la punktoj restu en la telefono."
+   ],
+   [
+    "🚒",
+    "Hospitaloj kaj fajrobrigadoj",
+    "Apartaj filtriloj, itinero per unu tuŝo."
+   ]
+  ],
+  "faq": [
+   [
+    "Ĉu oficialaj ŝirmejoj de civila protektado estas inkluditaj?",
+    "Ne. La oficiala listo ankoraŭ ne estas inkludita, kaj OpenStreetMap havas tre malmultajn. Demandu vian urbodomon aŭ la distriktan inspektorejon pri krizaj situacioj."
+   ]
+  ]
+ },
+ "notice": "Krizo: voku 112. La mapo estas nekompleta kaj ne anstataŭas oficialajn instrukciojn (RO-Alert).",
+ "values": {
+  "yes": "jes",
+  "assembly_point": "kolektiĝejo",
+  "hospital": "hospitalo",
+  "fire_station": "fajrobrigadejo"
+ },
+ "filters": {
+  "adunare": "Kolektiĝejoj",
+  "spital": "🏥 Hospitaloj",
+  "pompieri": "🚒 Fajrobrigadoj"
+ }
+}

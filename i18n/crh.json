@@ -1,0 +1,50 @@
+{
+ "tagline": "aşığıç halda qayda barmalı",
+ "singular": "Aşığıç yardım yeri",
+ "fields": {
+  "emergency": "Aşığıç hal",
+  "amenity": "Çeşit",
+  "opening_hours": "İş saatları",
+  "phone": "Telefon",
+  "operator": "İşletici"
+ },
+ "reports": {
+  "ok": "✅ Anda bar",
+  "blocked": "🚧 İrişip olmay",
+  "missing": "❌ Anda yoq"
+ },
+ "landing": {
+  "headline": "Kerek olğanda qayda barırsıñ?",
+  "lead": "Romaniyada OpenStreetMap bilgen toplanuv noqtaları, hastahaneler ve yanğın söndürüv qısımları. Kerek olmazdan evel baq.",
+  "cards": [
+   [
+    "📍",
+    "Evelden azırlan",
+    "Aileñnen körüşecek yerni şimdi sayla ve noqtalar telefonda qalsın dep rayonıñnı bir kere aç."
+   ],
+   [
+    "🚒",
+    "Hastahaneler ve yanğın söndürüvciler",
+    "Ayrı süzgüçler, bir basuvnen yol."
+   ]
+  ],
+  "faq": [
+   [
+    "Resmiy vatandaş qorçalav sığınaqları bu yerde barmı?",
+    "Yoq. Resmiy cedvel daa kirsetilmedi, OpenStreetMap'te ise pek az. Belediyeden yaki vilâyet fevqulade alları müfettişliginden sora."
+   ]
+  ]
+ },
+ "notice": "Aşığıç hal: 112-ge telefon et. Harita tolu degil ve resmiy köstermelerni (RO-Alert) deñiştirmey.",
+ "values": {
+  "yes": "ebet",
+  "assembly_point": "toplanuv noqtası",
+  "hospital": "hastahane",
+  "fire_station": "yanğın söndürüv qısmı"
+ },
+ "filters": {
+  "adunare": "Toplanuv noqtaları",
+  "spital": "🏥 Hastahaneler",
+  "pompieri": "🚒 Yanğın qısımları"
+ }
+}

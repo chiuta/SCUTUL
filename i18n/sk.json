@@ -1,0 +1,50 @@
+{
+ "tagline": "kam ísť v núdzi",
+ "singular": "Núdzové miesto",
+ "fields": {
+  "emergency": "Núdza",
+  "amenity": "Typ",
+  "opening_hours": "Otváracie hodiny",
+  "phone": "Telefón",
+  "operator": "Prevádzkovateľ"
+ },
+ "reports": {
+  "ok": "✅ Je tam",
+  "blocked": "🚧 Neprístupné",
+  "missing": "❌ Nie je tam"
+ },
+ "landing": {
+  "headline": "Kam pôjdeš, keď ide do tuhého?",
+  "lead": "Zhromaždiská, nemocnice a hasičské stanice v Rumunsku, ktoré pozná OpenStreetMap. Pozri sa skôr, než to budeš potrebovať.",
+  "cards": [
+   [
+    "📍",
+    "Priprav sa vopred",
+    "Už teraz si s rodinou vyberte miesto stretnutia a raz otvor svoju oblasť, aby body zostali v telefóne."
+   ],
+   [
+    "🚒",
+    "Nemocnice a hasiči",
+    "Samostatné filtre a trasa jedným ťuknutím."
+   ]
+  ],
+  "faq": [
+   [
+    "Sú tu aj oficiálne kryty civilnej ochrany?",
+    "Nie. Oficiálny zoznam zatiaľ nie je zahrnutý a v OpenStreetMap ich je veľmi málo. Opýtaj sa na obecnom úrade alebo na župnom inšpektoráte pre mimoriadne situácie."
+   ]
+  ]
+ },
+ "notice": "Stav núdze: volaj 112. Mapa nie je úplná a nenahrádza oficiálne pokyny (RO-Alert).",
+ "values": {
+  "yes": "áno",
+  "assembly_point": "zhromaždisko",
+  "hospital": "nemocnica",
+  "fire_station": "hasičská stanica"
+ },
+ "filters": {
+  "adunare": "Zhromaždiská",
+  "spital": "🏥 Nemocnice",
+  "pompieri": "🚒 Hasiči"
+ }
+}

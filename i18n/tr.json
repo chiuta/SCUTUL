@@ -1,0 +1,50 @@
+{
+ "tagline": "acil durumda nereye gidilir",
+ "singular": "Acil durum noktası",
+ "fields": {
+  "emergency": "Acil durum",
+  "amenity": "Tür",
+  "opening_hours": "Saatler",
+  "phone": "Telefon",
+  "operator": "İşletmeci"
+ },
+ "reports": {
+  "ok": "✅ Yerinde",
+  "blocked": "🚧 Erişilemiyor",
+  "missing": "❌ Yerinde yok"
+ },
+ "landing": {
+  "headline": "Zor anda nereye gidersin?",
+  "lead": "Romanya'da OpenStreetMap'te kayıtlı toplanma noktaları, hastaneler ve itfaiyeler. İhtiyaç duymadan önce bak.",
+  "cards": [
+   [
+    "📍",
+    "Önceden hazırlan",
+    "Şimdiden bir aile buluşma noktası seç ve noktalar telefonda kalsın diye bölgeni bir kez aç."
+   ],
+   [
+    "🚒",
+    "Hastaneler ve itfaiyeler",
+    "Ayrı filtreler, tek dokunuşla yol tarifi."
+   ]
+  ],
+  "faq": [
+   [
+    "Resmî sivil savunma sığınakları dahil mi?",
+    "Hayır. Resmî liste henüz dahil değil ve OpenStreetMap'te çok az sığınak var. Belediyene ya da il acil durum müfettişliğine sor."
+   ]
+  ]
+ },
+ "notice": "Acil durum: 112'yi ara. Harita eksiktir ve resmî talimatların (RO-Alert) yerini tutmaz.",
+ "values": {
+  "yes": "evet",
+  "assembly_point": "toplanma noktası",
+  "hospital": "hastane",
+  "fire_station": "itfaiye"
+ },
+ "filters": {
+  "adunare": "Toplanma noktaları",
+  "spital": "🏥 Hastaneler",
+  "pompieri": "🚒 İtfaiyeler"
+ }
+}

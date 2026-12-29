@@ -1,0 +1,50 @@
+{
+ "tagline": "紧急情况该去哪里",
+ "singular": "应急场所",
+ "fields": {
+  "emergency": "应急",
+  "amenity": "类型",
+  "opening_hours": "开放时间",
+  "phone": "电话",
+  "operator": "运营方"
+ },
+ "reports": {
+  "ok": "✅ 在那里",
+  "blocked": "🚧 无法进入",
+  "missing": "❌ 不存在"
+ },
+ "landing": {
+  "headline": "危急时刻该去哪里？",
+  "lead": "OpenStreetMap 收录的罗马尼亚集合点、医院和消防站。在需要之前先看一看。",
+  "cards": [
+   [
+    "📍",
+    "提前准备",
+    "现在就选定一个家人会合点，并打开一次您所在的区域，让这些点保存在手机上。"
+   ],
+   [
+    "🚒",
+    "医院和消防站",
+    "可分别筛选，一键导航。"
+   ]
+  ],
+  "faq": [
+   [
+    "包含官方民防避难所吗？",
+    "不包含。官方名单尚未收录，OpenStreetMap 上的也极少。请咨询市政厅或县紧急情况监察局。"
+   ]
+  ]
+ },
+ "notice": "紧急情况：请拨打 112。地图信息不完整，不能代替官方指示（RO-Alert）。",
+ "values": {
+  "yes": "是",
+  "assembly_point": "集合点",
+  "hospital": "医院",
+  "fire_station": "消防站"
+ },
+ "filters": {
+  "adunare": "集合点",
+  "spital": "🏥 医院",
+  "pompieri": "🚒 消防站"
+ }
+}

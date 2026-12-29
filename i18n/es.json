@@ -1,0 +1,50 @@
+{
+ "tagline": "dónde ir en una emergencia",
+ "singular": "Lugar de emergencia",
+ "fields": {
+  "emergency": "Emergencia",
+  "amenity": "Tipo",
+  "opening_hours": "Horario",
+  "phone": "Teléfono",
+  "operator": "Gestor"
+ },
+ "reports": {
+  "ok": "✅ Está ahí",
+  "blocked": "🚧 Sin acceso",
+  "missing": "❌ No está"
+ },
+ "landing": {
+  "headline": "¿Adónde vas cuando importa?",
+  "lead": "Puntos de reunión, hospitales y parques de bomberos de Rumanía que figuran en OpenStreetMap. Míralo antes de necesitarlo.",
+  "cards": [
+   [
+    "📍",
+    "Prepárate antes",
+    "Elige ya un punto de encuentro familiar y abre tu zona una vez para que los puntos se queden en el teléfono."
+   ],
+   [
+    "🚒",
+    "Hospitales y bomberos",
+    "Filtros separados, indicaciones con un toque."
+   ]
+  ],
+  "faq": [
+   [
+    "¿Están los refugios oficiales de protección civil?",
+    "No. La lista oficial aún no está incluida y OpenStreetMap tiene muy pocos. Pregunta en tu ayuntamiento o en la inspección de emergencias del distrito."
+   ]
+  ]
+ },
+ "notice": "Emergencia: llama al 112. El mapa está incompleto y no sustituye las instrucciones oficiales (RO-Alert).",
+ "values": {
+  "yes": "sí",
+  "assembly_point": "punto de reunión",
+  "hospital": "hospital",
+  "fire_station": "parque de bomberos"
+ },
+ "filters": {
+  "adunare": "Puntos de reunión",
+  "spital": "🏥 Hospitales",
+  "pompieri": "🚒 Bomberos"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "tagline": "para onde ir numa emergência",
+ "singular": "Local de emergência",
+ "fields": {
+  "emergency": "Emergência",
+  "amenity": "Tipo",
+  "opening_hours": "Horário",
+  "phone": "Telefone",
+  "operator": "Operador"
+ },
+ "reports": {
+  "ok": "✅ Está lá",
+  "blocked": "🚧 Inacessível",
+  "missing": "❌ Não está lá"
+ },
+ "landing": {
+  "headline": "Para onde vais quando é a sério?",
+  "lead": "Pontos de encontro, hospitais e quartéis de bombeiros na Roménia conhecidos pelo OpenStreetMap. Consulta antes de precisares.",
+  "cards": [
+   [
+    "📍",
+    "Prepara-te antes",
+    "Escolhe já um ponto de encontro da família e abre a tua zona uma vez para os pontos ficarem no telemóvel."
+   ],
+   [
+    "🚒",
+    "Hospitais e bombeiros",
+    "Filtros separados, direções num toque."
+   ]
+  ],
+  "faq": [
+   [
+    "Os abrigos oficiais de proteção civil estão incluídos?",
+    "Não. A lista oficial ainda não está incluída e o OpenStreetMap tem muito poucos. Pergunta na câmara municipal ou na inspeção distrital de emergências."
+   ]
+  ]
+ },
+ "notice": "Emergência: liga 112. O mapa está incompleto e não substitui as instruções oficiais (RO-Alert).",
+ "values": {
+  "yes": "sim",
+  "assembly_point": "ponto de encontro",
+  "hospital": "hospital",
+  "fire_station": "quartel de bombeiros"
+ },
+ "filters": {
+  "adunare": "Pontos de encontro",
+  "spital": "🏥 Hospitais",
+  "pompieri": "🚒 Bombeiros"
+ }
+}
