@@ -1,0 +1,50 @@
+{
+ "tagline": "ke mana pergi saat darurat",
+ "singular": "Tempat darurat",
+ "fields": {
+  "emergency": "Darurat",
+  "amenity": "Jenis",
+  "opening_hours": "Jam buka",
+  "phone": "Telepon",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Ada di sana",
+  "blocked": "🚧 Tidak dapat diakses",
+  "missing": "❌ Tidak ada di sana"
+ },
+ "landing": {
+  "headline": "Ke mana Anda pergi saat genting?",
+  "lead": "Titik kumpul, rumah sakit, dan pos pemadam di Rumania yang tercatat di OpenStreetMap. Lihatlah sebelum dibutuhkan.",
+  "cards": [
+   [
+    "📍",
+    "Bersiap lebih awal",
+    "Tentukan tempat bertemu keluarga sekarang dan buka area Anda sekali agar titik-titiknya tersimpan di ponsel."
+   ],
+   [
+    "🚒",
+    "Rumah sakit dan pos pemadam",
+    "Filter terpisah, petunjuk arah dengan satu ketukan."
+   ]
+  ],
+  "faq": [
+   [
+    "Apakah tempat perlindungan resmi pertahanan sipil disertakan?",
+    "Tidak. Daftar resmi belum disertakan dan OpenStreetMap hanya punya sangat sedikit. Tanyakan balai kota atau inspektorat darurat kabupaten."
+   ]
+  ]
+ },
+ "notice": "Darurat: telepon 112. Peta tidak lengkap dan tidak menggantikan instruksi resmi (RO-Alert).",
+ "values": {
+  "yes": "ya",
+  "assembly_point": "titik kumpul",
+  "hospital": "rumah sakit",
+  "fire_station": "pos pemadam kebakaran"
+ },
+ "filters": {
+  "adunare": "Titik kumpul",
+  "spital": "🏥 Rumah sakit",
+  "pompieri": "🚒 Pos pemadam"
+ }
+}
