@@ -1,0 +1,50 @@
+{
+ "tagline": "kuhu minna hädaolukorras",
+ "singular": "Hädaolukorra koht",
+ "fields": {
+  "emergency": "Hädaolukord",
+  "amenity": "Tüüp",
+  "opening_hours": "Lahtiolekuajad",
+  "phone": "Telefon",
+  "operator": "Haldaja"
+ },
+ "reports": {
+  "ok": "✅ On olemas",
+  "blocked": "🚧 Pole ligipääsetav",
+  "missing": "❌ Pole seal"
+ },
+ "landing": {
+  "headline": "Kuhu lähed, kui päriselt vaja?",
+  "lead": "Rumeenia kogunemiskohad, haiglad ja päästekomandod, mida OpenStreetMap tunneb. Vaata enne, kui vaja läheb.",
+  "cards": [
+   [
+    "📍",
+    "Valmistu ette",
+    "Valige pere kohtumispaik ja ava oma piirkond korra, et punktid jääksid telefoni."
+   ],
+   [
+    "🚒",
+    "Haiglad ja päästekomandod",
+    "Eraldi filtrid, teejuhised ühe puudutusega."
+   ]
+  ],
+  "faq": [
+   [
+    "Kas ametlikud varjendid on sees?",
+    "Ei. Ametlikku loendit veel pole ja OpenStreetMapis on neid väga vähe. Küsi omavalitsusest või maakonna päästeametist."
+   ]
+  ]
+ },
+ "notice": "Hädaolukord: helista 112. Kaart on puudulik ega asenda ametlikke juhiseid (RO-Alert).",
+ "values": {
+  "yes": "jah",
+  "assembly_point": "kogunemiskoht",
+  "hospital": "haigla",
+  "fire_station": "päästekomando"
+ },
+ "filters": {
+  "adunare": "Kogunemiskohad",
+  "spital": "🏥 Haiglad",
+  "pompieri": "🚒 Päästekomandod"
+ }
+}

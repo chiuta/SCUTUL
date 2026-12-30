@@ -1,0 +1,50 @@
+{
+ "tagline": "kurp doties ārkārtas gadījumā",
+ "singular": "Ārkārtas vieta",
+ "fields": {
+  "emergency": "Ārkārtas situācija",
+  "amenity": "Tips",
+  "opening_hours": "Darba laiks",
+  "phone": "Tālrunis",
+  "operator": "Apsaimniekotājs"
+ },
+ "reports": {
+  "ok": "✅ Ir uz vietas",
+  "blocked": "🚧 Nav piekļuves",
+  "missing": "❌ Tur nav"
+ },
+ "landing": {
+  "headline": "Kurp iesi, kad tas būs svarīgi?",
+  "lead": "OpenStreetMap zināmās pulcēšanās vietas, slimnīcas un ugunsdzēsēju depo Rumānijā. Apskati, pirms vajag.",
+  "cards": [
+   [
+    "📍",
+    "Sagatavojies",
+    "Izvēlieties ģimenes tikšanās vietu un vienreiz atver savu apgabalu, lai punkti paliek tālrunī."
+   ],
+   [
+    "🚒",
+    "Slimnīcas un ugunsdzēsēji",
+    "Atsevišķi filtri, maršruts ar vienu pieskārienu."
+   ]
+  ],
+  "faq": [
+   [
+    "Vai iekļautas oficiālās patvertnes?",
+    "Nē. Oficiālais saraksts vēl nav iekļauts, un OpenStreetMap to ir ļoti maz. Jautā pašvaldībā vai apriņķa civilās aizsardzības dienestā."
+   ]
+  ]
+ },
+ "notice": "Ārkārtas situācija: zvani 112. Karte ir nepilnīga un neaizstāj oficiālos norādījumus (RO-Alert).",
+ "values": {
+  "yes": "jā",
+  "assembly_point": "pulcēšanās vieta",
+  "hospital": "slimnīca",
+  "fire_station": "ugunsdzēsēju depo"
+ },
+ "filters": {
+  "adunare": "Pulcēšanās vietas",
+  "spital": "🏥 Slimnīcas",
+  "pompieri": "🚒 Ugunsdzēsēji"
+ }
+}

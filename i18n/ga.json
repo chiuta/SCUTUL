@@ -1,0 +1,50 @@
+{
+ "tagline": "cá rachaidh tú in éigeandáil",
+ "singular": "Áit éigeandála",
+ "fields": {
+  "emergency": "Éigeandáil",
+  "amenity": "Cineál",
+  "opening_hours": "Uaireanta",
+  "phone": "Fón",
+  "operator": "Oibreoir"
+ },
+ "reports": {
+  "ok": "✅ Tá sé ann",
+  "blocked": "🚧 Gan rochtain",
+  "missing": "❌ Níl sé ann"
+ },
+ "landing": {
+  "headline": "Cá rachaidh tú nuair atá sé tábhachtach?",
+  "lead": "Pointí tionóil, ospidéil agus stáisiúin dóiteáin sa Rómáin atá ar eolas ag OpenStreetMap. Féach sula mbíonn siad uait.",
+  "cards": [
+   [
+    "📍",
+    "Ullmhaigh roimh ré",
+    "Roghnaigh áit bhuailte don teaghlach agus oscail do cheantar uair amháin ionas go bhfanfaidh na pointí ar an bhfón."
+   ],
+   [
+    "🚒",
+    "Ospidéil agus stáisiúin dóiteáin",
+    "Scagairí ar leith, treoracha le tapáil amháin."
+   ]
+  ],
+  "faq": [
+   [
+    "An bhfuil foscadáin oifigiúla chosanta shibhialta san áireamh?",
+    "Níl. Níl an liosta oifigiúil san áireamh fós agus is fíorbheag díobh atá in OpenStreetMap. Fiafraigh den údarás áitiúil nó de chigireacht éigeandála an chontae."
+   ]
+  ]
+ },
+ "notice": "Éigeandáil: glaoigh ar 112. Tá an léarscáil neamhiomlán agus ní ghlacann sí áit treoracha oifigiúla (RO-Alert).",
+ "values": {
+  "yes": "tá",
+  "assembly_point": "pointe tionóil",
+  "hospital": "ospidéal",
+  "fire_station": "stáisiún dóiteáin"
+ },
+ "filters": {
+  "adunare": "Pointí tionóil",
+  "spital": "🏥 Ospidéil",
+  "pompieri": "🚒 Stáisiúin dóiteáin"
+ }
+}

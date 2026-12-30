@@ -1,0 +1,50 @@
+{
+ "tagline": "waar je heen gaat bij nood",
+ "singular": "Noodplek",
+ "fields": {
+  "emergency": "Noodgeval",
+  "amenity": "Type",
+  "opening_hours": "Openingstijden",
+  "phone": "Telefoon",
+  "operator": "Exploitant"
+ },
+ "reports": {
+  "ok": "✅ Hij is er",
+  "blocked": "🚧 Niet toegankelijk",
+  "missing": "❌ Niet aanwezig"
+ },
+ "landing": {
+  "headline": "Waar ga je heen als het erop aankomt?",
+  "lead": "Verzamelplaatsen, ziekenhuizen en brandweerkazernes in Roemenië die OpenStreetMap kent. Kijk voor je het nodig hebt.",
+  "cards": [
+   [
+    "📍",
+    "Bereid je voor",
+    "Kies nu een ontmoetingsplek voor het gezin en open je gebied één keer, zodat de punten op je telefoon blijven."
+   ],
+   [
+    "🚒",
+    "Ziekenhuizen en brandweer",
+    "Aparte filters, route met één tik."
+   ]
+  ],
+  "faq": [
+   [
+    "Staan officiële schuilplaatsen erin?",
+    "Nee. De officiële lijst zit er nog niet in en OpenStreetMap heeft er heel weinig. Vraag de gemeente of de provinciale rampendienst."
+   ]
+  ]
+ },
+ "notice": "Noodgeval: bel 112. De kaart is onvolledig en vervangt geen officiële instructies (RO-Alert).",
+ "values": {
+  "yes": "ja",
+  "assembly_point": "verzamelplaats",
+  "hospital": "ziekenhuis",
+  "fire_station": "brandweerkazerne"
+ },
+ "filters": {
+  "adunare": "Verzamelplaatsen",
+  "spital": "🏥 Ziekenhuizen",
+  "pompieri": "🚒 Brandweer"
+ }
+}

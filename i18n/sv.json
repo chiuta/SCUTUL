@@ -1,0 +1,50 @@
+{
+ "tagline": "vart man går i en nödsituation",
+ "singular": "Nödplats",
+ "fields": {
+  "emergency": "Nödsituation",
+  "amenity": "Typ",
+  "opening_hours": "Öppettider",
+  "phone": "Telefon",
+  "operator": "Operatör"
+ },
+ "reports": {
+  "ok": "✅ Den finns där",
+  "blocked": "🚧 Inte tillgängligt",
+  "missing": "❌ Finns inte där"
+ },
+ "landing": {
+  "headline": "Vart går du när det gäller?",
+  "lead": "Uppsamlingsplatser, sjukhus och brandstationer i Rumänien som OpenStreetMap känner till. Titta innan du behöver det.",
+  "cards": [
+   [
+    "📍",
+    "Förbered dig",
+    "Välj nu en mötesplats för familjen och öppna ditt område en gång så att punkterna finns kvar i telefonen."
+   ],
+   [
+    "🚒",
+    "Sjukhus och brandstationer",
+    "Egna filter, vägbeskrivning med ett tryck."
+   ]
+  ],
+  "faq": [
+   [
+    "Ingår officiella skyddsrum?",
+    "Nej. Den officiella listan ingår inte än och OpenStreetMap har väldigt få. Fråga kommunen eller länets räddningstjänst."
+   ]
+  ]
+ },
+ "notice": "Nödläge: ring 112. Kartan är ofullständig och ersätter inte officiella anvisningar (RO-Alert).",
+ "values": {
+  "yes": "ja",
+  "assembly_point": "uppsamlingsplats",
+  "hospital": "sjukhus",
+  "fire_station": "brandstation"
+ },
+ "filters": {
+  "adunare": "Uppsamlingsplatser",
+  "spital": "🏥 Sjukhus",
+  "pompieri": "🚒 Brandstationer"
+ }
+}

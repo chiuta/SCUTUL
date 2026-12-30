@@ -1,0 +1,50 @@
+{
+ "tagline": "fejn tmur f’emerġenza",
+ "singular": "Post ta’ emerġenza",
+ "fields": {
+  "emergency": "Emerġenza",
+  "amenity": "Tip",
+  "opening_hours": "Ħinijiet",
+  "phone": "Telefon",
+  "operator": "Operatur"
+ },
+ "reports": {
+  "ok": "✅ Qiegħed hemm",
+  "blocked": "🚧 Mhux aċċessibbli",
+  "missing": "❌ Mhux hemm"
+ },
+ "landing": {
+  "headline": "Fejn tmur meta jgħodd?",
+  "lead": "Punti ta’ ġbir, sptarijiet u stazzjonijiet tan-nar fir-Rumanija magħrufa minn OpenStreetMap. Ara qabel ikollok bżonnhom.",
+  "cards": [
+   [
+    "📍",
+    "Ħejji minn qabel",
+    "Agħżlu post fejn tiltaqgħu bħala familja u iftaħ iż-żona tiegħek darba biex il-punti jibqgħu fuq it-telefon."
+   ],
+   [
+    "🚒",
+    "Sptarijiet u stazzjonijiet tan-nar",
+    "Filtri separati, direzzjonijiet b’tektika waħda."
+   ]
+  ],
+  "faq": [
+   [
+    "Ix-xelters uffiċjali tal-protezzjoni ċivili inklużi?",
+    "Le. Il-lista uffiċjali għadha mhix inkluża u OpenStreetMap għandu ftit wisq. Staqsi lill-muniċipju jew lill-ispettorat tal-emerġenzi tal-kontea."
+   ]
+  ]
+ },
+ "notice": "Emerġenza: ċempel 112. Il-mappa mhix kompluta u ma tissostitwixxix struzzjonijiet uffiċjali (RO-Alert).",
+ "values": {
+  "yes": "iva",
+  "assembly_point": "punt ta’ ġbir",
+  "hospital": "sptar",
+  "fire_station": "stazzjon tan-nar"
+ },
+ "filters": {
+  "adunare": "Punti ta’ ġbir",
+  "spital": "🏥 Sptarijiet",
+  "pompieri": "🚒 Stazzjonijiet tan-nar"
+ }
+}

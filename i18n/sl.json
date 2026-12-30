@@ -1,0 +1,50 @@
+{
+ "tagline": "kam v nujnem primeru",
+ "singular": "Točka za nujne primere",
+ "fields": {
+  "emergency": "Nujni primer",
+  "amenity": "Vrsta",
+  "opening_hours": "Delovni čas",
+  "phone": "Telefon",
+  "operator": "Upravljavec"
+ },
+ "reports": {
+  "ok": "✅ Je tam",
+  "blocked": "🚧 Ni dostopno",
+  "missing": "❌ Ni tam"
+ },
+ "landing": {
+  "headline": "Kam greste, ko gre zares?",
+  "lead": "Zbirna mesta, bolnišnice in gasilske postaje v Romuniji, ki jih pozna OpenStreetMap. Poglejte, preden jih potrebujete.",
+  "cards": [
+   [
+    "📍",
+    "Pripravite se",
+    "Določite družinsko zbirališče in enkrat odprite svoje območje, da točke ostanejo v telefonu."
+   ],
+   [
+    "🚒",
+    "Bolnišnice in gasilci",
+    "Ločeni filtri, pot z enim dotikom."
+   ]
+  ],
+  "faq": [
+   [
+    "So vključena uradna zaklonišča?",
+    "Ne. Uradni seznam še ni vključen, v OpenStreetMap pa jih je zelo malo. Vprašajte občino ali okrožno službo za zaščito."
+   ]
+  ]
+ },
+ "notice": "Nujni primer: pokličite 112. Zemljevid ni popoln in ne nadomešča uradnih navodil (RO-Alert).",
+ "values": {
+  "yes": "da",
+  "assembly_point": "zbirno mesto",
+  "hospital": "bolnišnica",
+  "fire_station": "gasilska postaja"
+ },
+ "filters": {
+  "adunare": "Zbirna mesta",
+  "spital": "🏥 Bolnišnice",
+  "pompieri": "🚒 Gasilske postaje"
+ }
+}

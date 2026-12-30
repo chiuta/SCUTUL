@@ -1,0 +1,50 @@
+{
+ "tagline": "minne mennä hätätilanteessa",
+ "singular": "Hätäpaikka",
+ "fields": {
+  "emergency": "Hätätilanne",
+  "amenity": "Tyyppi",
+  "opening_hours": "Aukioloajat",
+  "phone": "Puhelin",
+  "operator": "Ylläpitäjä"
+ },
+ "reports": {
+  "ok": "✅ Se on paikallaan",
+  "blocked": "🚧 Ei pääsyä",
+  "missing": "❌ Ei ole siellä"
+ },
+ "landing": {
+  "headline": "Minne menet, kun on tosi kyseessä?",
+  "lead": "Romanian kokoontumispaikat, sairaalat ja paloasemat, jotka OpenStreetMap tuntee. Katso ennen kuin tarvitset.",
+  "cards": [
+   [
+    "📍",
+    "Varaudu",
+    "Sopikaa perheen kohtaamispaikka ja avaa alueesi kerran, jotta pisteet pysyvät puhelimessa."
+   ],
+   [
+    "🚒",
+    "Sairaalat ja paloasemat",
+    "Omat suodattimet, reittiohje yhdellä napautuksella."
+   ]
+  ],
+  "faq": [
+   [
+    "Ovatko viralliset väestönsuojat mukana?",
+    "Eivät. Virallista luetteloa ei vielä ole mukana ja OpenStreetMapissa on hyvin vähän. Kysy kunnalta tai maakunnan pelastuslaitokselta."
+   ]
+  ]
+ },
+ "notice": "Hätätilanne: soita 112. Kartta on puutteellinen eikä korvaa virallisia ohjeita (RO-Alert).",
+ "values": {
+  "yes": "kyllä",
+  "assembly_point": "kokoontumispaikka",
+  "hospital": "sairaala",
+  "fire_station": "paloasema"
+ },
+ "filters": {
+  "adunare": "Kokoontumispaikat",
+  "spital": "🏥 Sairaalat",
+  "pompieri": "🚒 Paloasemat"
+ }
+}

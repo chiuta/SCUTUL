@@ -1,0 +1,50 @@
+{
+ "tagline": "kur eiti nelaimės atveju",
+ "singular": "Pagalbos vieta",
+ "fields": {
+  "emergency": "Nelaimė",
+  "amenity": "Tipas",
+  "opening_hours": "Darbo laikas",
+  "phone": "Telefonas",
+  "operator": "Operatorius"
+ },
+ "reports": {
+  "ok": "✅ Yra vietoje",
+  "blocked": "🚧 Nepasiekiama",
+  "missing": "❌ Ten nėra"
+ },
+ "landing": {
+  "headline": "Kur eisite, kai bus svarbu?",
+  "lead": "OpenStreetMap žinomos susirinkimo vietos, ligoninės ir gaisrinės Rumunijoje. Pažiūrėkite, kol neprireikė.",
+  "cards": [
+   [
+    "📍",
+    "Pasiruoškite",
+    "Sutarkite šeimos susitikimo vietą ir kartą atverkite savo vietovę, kad taškai liktų telefone."
+   ],
+   [
+    "🚒",
+    "Ligoninės ir gaisrinės",
+    "Atskiri filtrai, maršrutas vienu bakstelėjimu."
+   ]
+  ],
+  "faq": [
+   [
+    "Ar įtrauktos oficialios priedangos?",
+    "Ne. Oficialus sąrašas dar neįtrauktas, o OpenStreetMap jų labai mažai. Klauskite savivaldybės ar apskrities ekstremalių situacijų tarnybos."
+   ]
+  ]
+ },
+ "notice": "Nelaimė: skambinkite 112. Žemėlapis nepilnas ir nepakeičia oficialių nurodymų (RO-Alert).",
+ "values": {
+  "yes": "taip",
+  "assembly_point": "susirinkimo vieta",
+  "hospital": "ligoninė",
+  "fire_station": "gaisrinė"
+ },
+ "filters": {
+  "adunare": "Susirinkimo vietos",
+  "spital": "🏥 Ligoninės",
+  "pompieri": "🚒 Gaisrinės"
+ }
+}
