@@ -1,0 +1,50 @@
+{
+ "tagline": "hvor du skal dra i en nødssituasjon",
+ "singular": "Sted for nødstilfeller",
+ "fields": {
+  "emergency": "Nødstilfelle",
+  "amenity": "Type",
+  "opening_hours": "Åpningstider",
+  "phone": "Telefon",
+  "operator": "Operatør"
+ },
+ "reports": {
+  "ok": "✅ Den er der",
+  "blocked": "🚧 Ikke tilgjengelig",
+  "missing": "❌ Ikke der"
+ },
+ "landing": {
+  "headline": "Hvor drar du når det gjelder?",
+  "lead": "Samlingsplasser, sykehus og brannstasjoner i Romania som er kjent i OpenStreetMap. Se etter før du trenger det.",
+  "cards": [
+   [
+    "📍",
+    "Forbered deg i forkant",
+    "Velg et møtested for familien nå, og åpne området ditt én gang så punktene blir liggende på telefonen."
+   ],
+   [
+    "🚒",
+    "Sykehus og brannstasjoner",
+    "Egne filtre, veibeskrivelse med ett trykk."
+   ]
+  ],
+  "faq": [
+   [
+    "Er offisielle tilfluktsrom fra sivilforsvaret med?",
+    "Nei. Den offisielle listen er ikke tatt med ennå, og OpenStreetMap har svært få. Spør rådhuset eller fylkets beredskapsinspektorat."
+   ]
+  ]
+ },
+ "notice": "Nødstilfelle: ring 112. Kartet er ufullstendig og erstatter ikke offisielle instrukser (RO-Alert).",
+ "values": {
+  "yes": "ja",
+  "assembly_point": "samlingsplass",
+  "hospital": "sykehus",
+  "fire_station": "brannstasjon"
+ },
+ "filters": {
+  "adunare": "Samlingsplasser",
+  "spital": "🏥 Sykehus",
+  "pompieri": "🚒 Brannstasjoner"
+ }
+}

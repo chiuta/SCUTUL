@@ -1,0 +1,50 @@
+{
+ "tagline": "saan pupunta sa emergency",
+ "singular": "Lugar sa emergency",
+ "fields": {
+  "emergency": "Emergency",
+  "amenity": "Uri",
+  "opening_hours": "Oras",
+  "phone": "Telepono",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Naroon ito",
+  "blocked": "🚧 Hindi accessible",
+  "missing": "❌ Wala roon"
+ },
+ "landing": {
+  "headline": "Saan ka pupunta kapag mahalaga?",
+  "lead": "Mga tipunan, ospital at istasyon ng bumbero sa Romania na alam ng OpenStreetMap. Tingnan bago mo pa kailanganin.",
+  "cards": [
+   [
+    "📍",
+    "Maghanda nang maaga",
+    "Pumili na ngayon ng tagpuan ng pamilya at buksan minsan ang inyong lugar para manatili sa telepono ang mga punto."
+   ],
+   [
+    "🚒",
+    "Mga ospital at istasyon ng bumbero",
+    "Hiwalay na mga filter, direksiyon sa isang tap."
+   ]
+  ],
+  "faq": [
+   [
+    "Kasama ba ang mga opisyal na silungan ng proteksiyong sibil?",
+    "Hindi. Hindi pa kasama ang opisyal na listahan at kakaunti lang ang nasa OpenStreetMap. Magtanong sa munisipyo o sa inspektorado ng emergency ng county."
+   ]
+  ]
+ },
+ "notice": "Emergency: tumawag sa 112. Hindi kumpleto ang mapa at hindi ito kapalit ng opisyal na tagubilin (RO-Alert).",
+ "values": {
+  "yes": "oo",
+  "assembly_point": "tipunan",
+  "hospital": "ospital",
+  "fire_station": "istasyon ng bumbero"
+ },
+ "filters": {
+  "adunare": "Mga tipunan",
+  "spital": "🏥 Mga ospital",
+  "pompieri": "🚒 Mga istasyon ng bumbero"
+ }
+}
