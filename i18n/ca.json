@@ -1,0 +1,50 @@
+{
+ "tagline": "on anar en una emergència",
+ "singular": "Lloc d'emergència",
+ "fields": {
+  "emergency": "Emergència",
+  "amenity": "Tipus",
+  "opening_hours": "Horari",
+  "phone": "Telèfon",
+  "operator": "Operador"
+ },
+ "reports": {
+  "ok": "✅ Hi és",
+  "blocked": "🚧 Inaccessible",
+  "missing": "❌ No hi és"
+ },
+ "landing": {
+  "headline": "On aneu quan cal?",
+  "lead": "Punts de trobada, hospitals i parcs de bombers de Romania coneguts per OpenStreetMap. Mireu-los abans que calgui.",
+  "cards": [
+   [
+    "📍",
+    "Prepareu-vos abans",
+    "Fixeu ara on es trobarà la família i obriu la vostra zona una vegada perquè els punts quedin al telèfon."
+   ],
+   [
+    "🚒",
+    "Hospitals i bombers",
+    "Filtres propis, navegació amb un toc."
+   ]
+  ],
+  "faq": [
+   [
+    "Inclou els refugis oficials de protecció civil?",
+    "No. Les llistes oficials encara no hi són i OpenStreetMap en té molt pocs. Pregunteu a l'ajuntament o al servei d'emergències del districte."
+   ]
+  ]
+ },
+ "notice": "Emergència: truqueu al 112. El mapa és incomplet i no substitueix les indicacions oficials (RO-Alert).",
+ "values": {
+  "yes": "sí",
+  "assembly_point": "punt de trobada",
+  "hospital": "hospital",
+  "fire_station": "parc de bombers"
+ },
+ "filters": {
+  "adunare": "Punts de trobada",
+  "spital": "🏥 Hospitals",
+  "pompieri": "🚒 Bombers"
+ }
+}
