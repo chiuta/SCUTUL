@@ -1,0 +1,50 @@
+{
+ "tagline": "đi đâu khi khẩn cấp",
+ "singular": "Nơi khẩn cấp",
+ "fields": {
+  "emergency": "Khẩn cấp",
+  "amenity": "Loại",
+  "opening_hours": "Giờ mở cửa",
+  "phone": "Điện thoại",
+  "operator": "Đơn vị vận hành"
+ },
+ "reports": {
+  "ok": "✅ Có ở đó",
+  "blocked": "🚧 Không tiếp cận được",
+  "missing": "❌ Không có ở đó"
+ },
+ "landing": {
+  "headline": "Lúc cần kíp bạn đi đâu?",
+  "lead": "Điểm tập trung, bệnh viện và trạm cứu hỏa ở Romania mà OpenStreetMap biết. Hãy xem trước khi cần.",
+  "cards": [
+   [
+    "📍",
+    "Chuẩn bị trước",
+    "Chọn ngay nơi gia đình gặp nhau và mở khu vực của bạn một lần để các điểm được lưu trên điện thoại."
+   ],
+   [
+    "🚒",
+    "Bệnh viện và cứu hỏa",
+    "Bộ lọc riêng, chỉ đường bằng một chạm."
+   ]
+  ],
+  "faq": [
+   [
+    "Có gồm hầm trú ẩn dân phòng chính thức không?",
+    "Không. Danh sách chính thức chưa được đưa vào và OpenStreetMap có rất ít. Hãy hỏi tòa thị chính hoặc cơ quan ứng cứu của hạt."
+   ]
+  ]
+ },
+ "notice": "Khẩn cấp: gọi 112. Bản đồ chưa đầy đủ và không thay thế chỉ dẫn chính thức (RO-Alert).",
+ "values": {
+  "yes": "có",
+  "assembly_point": "điểm tập trung",
+  "hospital": "bệnh viện",
+  "fire_station": "trạm cứu hỏa"
+ },
+ "filters": {
+  "adunare": "Điểm tập trung",
+  "spital": "🏥 Bệnh viện",
+  "pompieri": "🚒 Cứu hỏa"
+ }
+}
