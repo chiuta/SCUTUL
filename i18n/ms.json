@@ -1,0 +1,50 @@
+{
+ "tagline": "ke mana pergi semasa kecemasan",
+ "singular": "Tempat kecemasan",
+ "fields": {
+  "emergency": "Kecemasan",
+  "amenity": "Jenis",
+  "opening_hours": "Waktu operasi",
+  "phone": "Telefon",
+  "operator": "Pengendali"
+ },
+ "reports": {
+  "ok": "✅ Ada di situ",
+  "blocked": "🚧 Tidak boleh diakses",
+  "missing": "❌ Tiada di situ"
+ },
+ "landing": {
+  "headline": "Ke mana anda pergi apabila perlu?",
+  "lead": "Titik berkumpul, hospital dan balai bomba di Romania yang diketahui OpenStreetMap. Lihat sebelum anda memerlukannya.",
+  "cards": [
+   [
+    "📍",
+    "Bersedia awal",
+    "Tetapkan sekarang tempat keluarga berjumpa dan buka kawasan anda sekali supaya titik disimpan dalam telefon."
+   ],
+   [
+    "🚒",
+    "Hospital dan bomba",
+    "Penapis khusus, navigasi dengan satu ketikan."
+   ]
+  ],
+  "faq": [
+   [
+    "Adakah tempat perlindungan awam rasmi disertakan?",
+    "Tidak. Senarai rasmi belum dimasukkan dan OpenStreetMap ada amat sedikit. Tanya dewan bandaran atau agensi kecemasan daerah."
+   ]
+  ]
+ },
+ "notice": "Kecemasan: telefon 112. Peta tidak lengkap dan tidak menggantikan arahan rasmi (RO-Alert).",
+ "values": {
+  "yes": "ya",
+  "assembly_point": "titik berkumpul",
+  "hospital": "hospital",
+  "fire_station": "balai bomba"
+ },
+ "filters": {
+  "adunare": "Titik berkumpul",
+  "spital": "🏥 Hospital",
+  "pompieri": "🚒 Bomba"
+ }
+}
