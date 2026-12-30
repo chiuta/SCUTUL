@@ -1,0 +1,50 @@
+{
+ "tagline": "uende wapi katika dharura",
+ "singular": "Mahali pa dharura",
+ "fields": {
+  "emergency": "Dharura",
+  "amenity": "Aina",
+  "opening_hours": "Saa za kazi",
+  "phone": "Simu",
+  "operator": "Mwendeshaji"
+ },
+ "reports": {
+  "ok": "✅ Ipo",
+  "blocked": "🚧 Haifikiki",
+  "missing": "❌ Haipo hapo"
+ },
+ "landing": {
+  "headline": "Unaenda wapi inapokuwa muhimu?",
+  "lead": "Sehemu za kukusanyika, hospitali na vituo vya zimamoto nchini Romania vinavyojulikana na OpenStreetMap. Tazama kabla ya kuhitaji.",
+  "cards": [
+   [
+    "📍",
+    "Jiandae mapema",
+    "Chagueni sasa mahali pa familia kukutana na ufungue eneo lako mara moja ili alama zibaki kwenye simu."
+   ],
+   [
+    "🚒",
+    "Hospitali na vituo vya zimamoto",
+    "Vichujio tofauti, maelekezo kwa mguso mmoja."
+   ]
+  ],
+  "faq": [
+   [
+    "Je, makazi rasmi ya ulinzi wa raia yamejumuishwa?",
+    "Hapana. Orodha rasmi bado haijajumuishwa na OpenStreetMap ina machache sana. Uliza manispaa au ofisi ya dharura ya kaunti."
+   ]
+  ]
+ },
+ "notice": "Dharura: piga 112. Ramani si kamili na haichukui nafasi ya maagizo rasmi (RO-Alert).",
+ "values": {
+  "yes": "ndiyo",
+  "assembly_point": "sehemu ya kukusanyika",
+  "hospital": "hospitali",
+  "fire_station": "kituo cha zimamoto"
+ },
+ "filters": {
+  "adunare": "Sehemu za kukusanyika",
+  "spital": "🏥 Hospitali",
+  "pompieri": "🚒 Vituo vya zimamoto"
+ }
+}
