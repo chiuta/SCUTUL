@@ -1,0 +1,50 @@
+{
+ "tagline": "hvert á að fara í neyð",
+ "singular": "Neyðarstaður",
+ "fields": {
+  "emergency": "Neyðartilvik",
+  "amenity": "Tegund",
+  "opening_hours": "Opnunartími",
+  "phone": "Sími",
+  "operator": "Rekstraraðili"
+ },
+ "reports": {
+  "ok": "✅ Það er á staðnum",
+  "blocked": "🚧 Ekki aðgengilegt",
+  "missing": "❌ Ekki þarna"
+ },
+ "landing": {
+  "headline": "Hvert ferðu þegar mikið liggur við?",
+  "lead": "Söfnunarstaðir, sjúkrahús og slökkvistöðvar í Rúmeníu sem OpenStreetMap veit um. Skoðaðu áður en þú þarft á því að halda.",
+  "cards": [
+   [
+    "📍",
+    "Undirbúðu þig fyrir fram",
+    "Veldu núna stað þar sem fjölskyldan hittist og opnaðu svæðið þitt einu sinni svo punktarnir geymist í símanum."
+   ],
+   [
+    "🚒",
+    "Sjúkrahús og slökkvistöðvar",
+    "Aðskildar síur, leiðarlýsing með einni snertingu."
+   ]
+  ],
+  "faq": [
+   [
+    "Eru opinber almannavarnaskýli með?",
+    "Nei. Opinberi listinn er ekki enn með og OpenStreetMap hefur mjög fá. Spyrðu ráðhúsið þitt eða neyðarvarnaeftirlit sýslunnar."
+   ]
+  ]
+ },
+ "notice": "Neyðartilvik: hringdu í 112. Kortið er ófullkomið og kemur ekki í stað opinberra fyrirmæla (RO-Alert).",
+ "values": {
+  "yes": "já",
+  "assembly_point": "söfnunarstaður",
+  "hospital": "sjúkrahús",
+  "fire_station": "slökkvistöð"
+ },
+ "filters": {
+  "adunare": "Söfnunarstaðir",
+  "spital": "🏥 Sjúkrahús",
+  "pompieri": "🚒 Slökkvistöðvar"
+ }
+}

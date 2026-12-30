@@ -1,0 +1,50 @@
+{
+ "tagline": "təcili vəziyyətdə hara getməli",
+ "singular": "Təcili hal yeri",
+ "fields": {
+  "emergency": "Təcili hal",
+  "amenity": "Növ",
+  "opening_hours": "İş saatları",
+  "phone": "Telefon",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Yerindədir",
+  "blocked": "🚧 Əlçatan deyil",
+  "missing": "❌ Orada yoxdur"
+ },
+ "landing": {
+  "headline": "Vacib anda hara gedirsiniz?",
+  "lead": "Rumıniyada OpenStreetMap-ə məlum olan toplanma məntəqələri, xəstəxanalar və yanğınsöndürmə hissələri. Ehtiyac yaranmazdan əvvəl baxın.",
+  "cards": [
+   [
+    "📍",
+    "Əvvəlcədən hazırlaşın",
+    "İndi ailə üçün görüş yeri seçin və nöqtələrin telefonda qalması üçün ərazinizi bir dəfə açın."
+   ],
+   [
+    "🚒",
+    "Xəstəxanalar və yanğınsöndürmə hissələri",
+    "Ayrıca filtrlər, bir toxunuşla istiqamət."
+   ]
+  ],
+  "faq": [
+   [
+    "Rəsmi mülki müdafiə sığınacaqları daxildirmi?",
+    "Xeyr. Rəsmi siyahı hələ daxil edilməyib və OpenStreetMap-də sığınacaqlar çox azdır. Bələdiyyənizdən və ya qəza fövqəladə hallar müfəttişliyindən soruşun."
+   ]
+  ]
+ },
+ "notice": "Təcili hal: 112-yə zəng edin. Xəritə natamamdır və rəsmi göstərişləri (RO-Alert) əvəz etmir.",
+ "values": {
+  "yes": "bəli",
+  "assembly_point": "toplanma məntəqəsi",
+  "hospital": "xəstəxana",
+  "fire_station": "yanğınsöndürmə hissəsi"
+ },
+ "filters": {
+  "adunare": "Toplanma məntəqələri",
+  "spital": "🏥 Xəstəxanalar",
+  "pompieri": "🚒 Yanğınsöndürmə hissələri"
+ }
+}

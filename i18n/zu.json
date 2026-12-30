@@ -1,0 +1,50 @@
+{
+ "tagline": "ongaya khona esimweni esiphuthumayo",
+ "singular": "Indawo yezimo eziphuthumayo",
+ "fields": {
+  "emergency": "Isimo esiphuthumayo",
+  "amenity": "Uhlobo",
+  "opening_hours": "Amahora",
+  "phone": "Ucingo",
+  "operator": "Umsebenzisi ophethe"
+ },
+ "reports": {
+  "ok": "✅ Ikhona",
+  "blocked": "🚧 Ayifinyeleleki",
+  "missing": "❌ Ayikho lapho"
+ },
+ "landing": {
+  "headline": "Uyaphi uma kubalulekile?",
+  "lead": "Amaphuzu okuhlangana, izibhedlela neziteshi zezicishamlilo eRomania ezaziwa yi-OpenStreetMap. Bheka ngaphambi kokuthi uzidinge.",
+  "cards": [
+   [
+    "📍",
+    "Lungiselela kusengaphambili",
+    "Khetha manje indawo yokuhlangana komndeni bese uvula indawo yangakini kanye ukuze amaphuzu ahlale ocingweni."
+   ],
+   [
+    "🚒",
+    "Izibhedlela neziteshi zezicishamlilo",
+    "Izihlungi ezihlukile, izinkomba ngokuthepha kanye."
+   ]
+  ],
+  "faq": [
+   [
+    "Ingabe izindawo zokukhosela ezisemthethweni zokuvikelwa komphakathi zifakiwe?",
+    "Cha. Uhlu olusemthethweni alukafakwa futhi i-OpenStreetMap inezimbalwa kakhulu. Buza ihholo ledolobha lakho noma ihhovisi lesifunda lezimo eziphuthumayo."
+   ]
+  ]
+ },
+ "notice": "Isimo esiphuthumayo: shayela u-112. Imephu ayiphelele futhi ayithathi isikhundla seziqondiso ezisemthethweni (RO-Alert).",
+ "values": {
+  "yes": "yebo",
+  "assembly_point": "iphuzu lokuhlangana",
+  "hospital": "isibhedlela",
+  "fire_station": "isiteshi sezicishamlilo"
+ },
+ "filters": {
+  "adunare": "Amaphuzu okuhlangana",
+  "spital": "🏥 Izibhedlela",
+  "pompieri": "🚒 Iziteshi zezicishamlilo"
+ }
+}

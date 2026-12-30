@@ -1,0 +1,50 @@
+{
+ "tagline": "ble i fynd mewn argyfwng",
+ "singular": "Man argyfwng",
+ "fields": {
+  "emergency": "Argyfwng",
+  "amenity": "Math",
+  "opening_hours": "Oriau",
+  "phone": "Ffôn",
+  "operator": "Gweithredwr"
+ },
+ "reports": {
+  "ok": "✅ Mae yno",
+  "blocked": "🚧 Anhygyrch",
+  "missing": "❌ Ddim yno"
+ },
+ "landing": {
+  "headline": "Ble rydych chi'n mynd pan mae'n cyfrif?",
+  "lead": "Mannau ymgynnull, ysbytai a gorsafoedd tân yn Rwmania y mae OpenStreetMap yn gwybod amdanynt. Edrychwch cyn bod arnoch eu hangen.",
+  "cards": [
+   [
+    "📍",
+    "Paratowch ymlaen llaw",
+    "Dewiswch fan cyfarfod i'r teulu nawr ac agorwch eich ardal unwaith fel bod y pwyntiau'n aros ar y ffôn."
+   ],
+   [
+    "🚒",
+    "Ysbytai a gorsafoedd tân",
+    "Hidlyddion ar wahân, cyfarwyddiadau mewn un tap."
+   ]
+  ],
+  "faq": [
+   [
+    "Ydy llochesi amddiffyn sifil swyddogol wedi'u cynnwys?",
+    "Nac ydyn. Nid yw'r rhestr swyddogol wedi'i chynnwys eto ac ychydig iawn sydd gan OpenStreetMap. Holwch neuadd eich tref neu arolygiaeth argyfyngau'r sir."
+   ]
+  ]
+ },
+ "notice": "Argyfwng: ffoniwch 112. Mae'r map yn anghyflawn ac nid yw'n disodli cyfarwyddiadau swyddogol (RO-Alert).",
+ "values": {
+  "yes": "ie",
+  "assembly_point": "man ymgynnull",
+  "hospital": "ysbyty",
+  "fire_station": "gorsaf dân"
+ },
+ "filters": {
+  "adunare": "Mannau ymgynnull",
+  "spital": "🏥 Ysbytai",
+  "pompieri": "🚒 Gorsafoedd tân"
+ }
+}

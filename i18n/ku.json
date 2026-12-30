@@ -1,0 +1,50 @@
+{
+ "tagline": "di rewşa awarte de tu herî ku",
+ "singular": "Cihê awarte",
+ "fields": {
+  "emergency": "Rewşa awarte",
+  "amenity": "Cure",
+  "opening_hours": "Demjimêr",
+  "phone": "Telefon",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Li wir e",
+  "blocked": "🚧 Nayê gihîştin",
+  "missing": "❌ Li wir tune"
+ },
+ "landing": {
+  "headline": "Gava girîng be, tu diçî ku?",
+  "lead": "Xalên kombûnê, nexweşxane û stasyonên agirkujiyê yên li Romanyayê yên ku OpenStreetMap dizane. Berî ku pêwîstiya te pê çêbibe lê binêre.",
+  "cards": [
+   [
+    "📍",
+    "Pêşî amade be",
+    "Niha cihekî hevdîtina malbatê hilbijêre û herêma xwe carekê veke da ku xal di telefonê de bimînin."
+   ],
+   [
+    "🚒",
+    "Nexweşxane û stasyonên agirkujiyê",
+    "Parzûnên cuda, rêberî bi tikandinekê."
+   ]
+  ],
+  "faq": [
+   [
+    "Stargehên fermî yên parastina sivîl tê de ne?",
+    "Na. Lîsteya fermî hîn nehatiye zêdekirin û li OpenStreetMap pir hindik hene. Ji şaredariya xwe an ji midûriya rewşên awarte ya parêzgehê bipirse."
+   ]
+  ]
+ },
+ "notice": "Rewşa awarte: telefonî 112 bike. Nexşe ne temam e û cihê talîmatên fermî (RO-Alert) nagire.",
+ "values": {
+  "yes": "erê",
+  "assembly_point": "xala kombûnê",
+  "hospital": "nexweşxane",
+  "fire_station": "stasyona agirkujiyê"
+ },
+ "filters": {
+  "adunare": "Xalên kombûnê",
+  "spital": "🏥 Nexweşxane",
+  "pompieri": "🚒 Stasyonên agirkujiyê"
+ }
+}

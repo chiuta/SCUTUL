@@ -1,0 +1,50 @@
+{
+ "tagline": "kuda ići u hitnom slučaju",
+ "singular": "Mjesto za hitne slučajeve",
+ "fields": {
+  "emergency": "Hitni slučaj",
+  "amenity": "Vrsta",
+  "opening_hours": "Radno vrijeme",
+  "phone": "Telefon",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Tu je",
+  "blocked": "🚧 Nije pristupačno",
+  "missing": "❌ Nije tamo"
+ },
+ "landing": {
+  "headline": "Kuda ići kada je zaista važno?",
+  "lead": "Zborna mjesta, bolnice i vatrogasne stanice u Rumuniji poznate u OpenStreetMap. Pogledajte prije nego što vam zatreba.",
+  "cards": [
+   [
+    "📍",
+    "Pripremite se unaprijed",
+    "Odmah odaberite mjesto sastanka porodice i jednom otvorite svoje područje kako bi tačke ostale na telefonu."
+   ],
+   [
+    "🚒",
+    "Bolnice i vatrogasne stanice",
+    "Zasebni filteri, upute za put jednim dodirom."
+   ]
+  ],
+  "faq": [
+   [
+    "Da li su uključena službena skloništa civilne zaštite?",
+    "Ne. Službeni spisak još nije uključen, a OpenStreetMap ih ima vrlo malo. Pitajte svoju gradsku upravu ili županijski inspektorat za vanredne situacije."
+   ]
+  ]
+ },
+ "notice": "Hitni slučaj: nazovite 112. Karta je nepotpuna i ne zamjenjuje službene upute (RO-Alert).",
+ "values": {
+  "yes": "da",
+  "assembly_point": "zborno mjesto",
+  "hospital": "bolnica",
+  "fire_station": "vatrogasna stanica"
+ },
+ "filters": {
+  "adunare": "Zborna mjesta",
+  "spital": "🏥 Bolnice",
+  "pompieri": "🚒 Vatrogasne stanice"
+ }
+}

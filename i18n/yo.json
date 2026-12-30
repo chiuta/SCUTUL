@@ -1,0 +1,50 @@
+{
+ "tagline": "ibi tí o ó lọ ní pàjáwìrì",
+ "singular": "Ibi pàjáwìrì",
+ "fields": {
+  "emergency": "Pàjáwìrì",
+  "amenity": "Irú",
+  "opening_hours": "Àwọn wákàtí",
+  "phone": "Fóònù",
+  "operator": "Olùṣàkóso"
+ },
+ "reports": {
+  "ok": "✅ Ó wà níbẹ̀",
+  "blocked": "🚧 Kò ṣeé dé",
+  "missing": "❌ Kò sí níbẹ̀"
+ },
+ "landing": {
+  "headline": "Níbo ni o máa lọ nígbà tó bá ṣe pàtàkì?",
+  "lead": "Àwọn ojú-ibi ìkórajọ, ilé ìwòsàn àti ibùdó panápaná ní Romania tí OpenStreetMap mọ̀. Wò ó kí o tó nílò rẹ̀.",
+  "cards": [
+   [
+    "📍",
+    "Múra sílẹ̀ ṣáájú",
+    "Yan ibi ìpàdé ìdílé báyìí kí o sì ṣí àgbègbè rẹ lẹ́ẹ̀kan kí àwọn ojú-ibi náà lè wà lórí fóònù."
+   ],
+   [
+    "🚒",
+    "Ilé ìwòsàn àti ibùdó panápaná",
+    "Àwọn asẹ́ ọ̀tọ̀, ìtọ́sọ́nà pẹ̀lú ìtẹ̀ kan."
+   ]
+  ],
+  "faq": [
+   [
+    "Ṣé àwọn ibi ààbò aráàlú ti ìjọba wà nínú rẹ̀?",
+    "Rárá. Àkójọ ti ìjọba kò tíì sí nínú rẹ̀, OpenStreetMap sì ní díẹ̀ gan-an. Béèrè lọ́wọ́ gbọ̀ngàn ìlú rẹ tàbí ọ́fíìsì àyẹ̀wò pàjáwìrì county."
+   ]
+  ]
+ },
+ "notice": "Pàjáwìrì: pe 112. Máàpù náà kò pé, kò sì rọ́pò àwọn ìtọ́ni ìjọba (RO-Alert).",
+ "values": {
+  "yes": "bẹ́ẹ̀ni",
+  "assembly_point": "ojú-ibi ìkórajọ",
+  "hospital": "ilé ìwòsàn",
+  "fire_station": "ibùdó panápaná"
+ },
+ "filters": {
+  "adunare": "Àwọn ojú-ibi ìkórajọ",
+  "spital": "🏥 Àwọn ilé ìwòsàn",
+  "pompieri": "🚒 Àwọn ibùdó panápaná"
+ }
+}

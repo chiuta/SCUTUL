@@ -1,0 +1,50 @@
+{
+ "tagline": "nora joan larrialdi batean",
+ "singular": "Larrialdietarako lekua",
+ "fields": {
+  "emergency": "Larrialdia",
+  "amenity": "Mota",
+  "opening_hours": "Ordutegia",
+  "phone": "Telefonoa",
+  "operator": "Operadorea"
+ },
+ "reports": {
+  "ok": "✅ Hor dago",
+  "blocked": "🚧 Ez dago irisgarri",
+  "missing": "❌ Ez dago hor"
+ },
+ "landing": {
+  "headline": "Nora joan benetan behar denean?",
+  "lead": "OpenStreetMap-ek ezagutzen dituen Errumaniako bilgune-puntuak, ospitaleak eta suhiltzaile-etxeak. Begiratu behar izan aurretik.",
+  "cards": [
+   [
+    "📍",
+    "Prestatu aldez aurretik",
+    "Aukeratu orain familiarentzako elkartzeko leku bat eta ireki zure eremua behin, puntuak telefonoan gera daitezen."
+   ],
+   [
+    "🚒",
+    "Ospitaleak eta suhiltzaile-etxeak",
+    "Iragazki bereiziak, jarraibideak sakatze bakarrarekin."
+   ]
+  ],
+  "faq": [
+   [
+    "Babes zibileko aterpe ofizialak sartzen dira?",
+    "Ez. Zerrenda ofiziala ez dago oraindik sartuta eta OpenStreetMap-ek oso gutxi ditu. Galdetu zure udaletxean edo konderriko larrialdi-ikuskaritzan."
+   ]
+  ]
+ },
+ "notice": "Larrialdia: deitu 112ra. Mapa osatu gabe dago eta ez ditu jarraibide ofizialak ordezkatzen (RO-Alert).",
+ "values": {
+  "yes": "bai",
+  "assembly_point": "bilgune-puntua",
+  "hospital": "ospitalea",
+  "fire_station": "suhiltzaile-etxea"
+ },
+ "filters": {
+  "adunare": "Bilgune-puntuak",
+  "spital": "🏥 Ospitaleak",
+  "pompieri": "🚒 Suhiltzaile-etxeak"
+ }
+}

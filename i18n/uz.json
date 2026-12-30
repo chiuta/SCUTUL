@@ -1,0 +1,50 @@
+{
+ "tagline": "favqulodda holatda qayerga borish kerak",
+ "singular": "Favqulodda holat joyi",
+ "fields": {
+  "emergency": "Favqulodda holat",
+  "amenity": "Turi",
+  "opening_hours": "Ish vaqti",
+  "phone": "Telefon",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Joyida bor",
+  "blocked": "🚧 Kirib boʻlmaydi",
+  "missing": "❌ U yerda yoʻq"
+ },
+ "landing": {
+  "headline": "Muhim paytda qayerga borasiz?",
+  "lead": "Ruminiyadagi OpenStreetMapʼga maʼlum yigʻilish joylari, shifoxonalar va oʻt oʻchirish qismlari. Kerak boʻlishidan oldin koʻrib qoʻying.",
+  "cards": [
+   [
+    "📍",
+    "Oldindan tayyorlaning",
+    "Hozirdan oilaviy uchrashuv joyini tanlang va nuqtalar telefonda qolishi uchun hududingizni bir marta oching."
+   ],
+   [
+    "🚒",
+    "Shifoxonalar va oʻt oʻchirish qismlari",
+    "Alohida filtrlar, bir bosishda yoʻnalish."
+   ]
+  ],
+  "faq": [
+   [
+    "Rasmiy fuqaro muhofazasi boshpanalari kiritilganmi?",
+    "Yoʻq. Rasmiy roʻyxat hali kiritilmagan, OpenStreetMapʼda esa ular juda kam. Hokimligingizdan yoki okrug favqulodda vaziyatlar inspektoratidan soʻrang."
+   ]
+  ]
+ },
+ "notice": "Favqulodda holat: 112 ga qoʻngʻiroq qiling. Xarita toʻliq emas va rasmiy koʻrsatmalar (RO-Alert) oʻrnini bosmaydi.",
+ "values": {
+  "yes": "ha",
+  "assembly_point": "yigʻilish joyi",
+  "hospital": "shifoxona",
+  "fire_station": "oʻt oʻchirish qismi"
+ },
+ "filters": {
+  "adunare": "Yigʻilish joylari",
+  "spital": "🏥 Shifoxonalar",
+  "pompieri": "🚒 Oʻt oʻchirish qismlari"
+ }
+}

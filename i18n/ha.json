@@ -1,0 +1,50 @@
+{
+ "tagline": "inda za a je a lokacin gaggawa",
+ "singular": "Wurin gaggawa",
+ "fields": {
+  "emergency": "Gaggawa",
+  "amenity": "Iri",
+  "opening_hours": "Lokutan aiki",
+  "phone": "Waya",
+  "operator": "Mai gudanarwa"
+ },
+ "reports": {
+  "ok": "✅ Yana nan",
+  "blocked": "🚧 Ba a iya shiga",
+  "missing": "❌ Ba ya nan"
+ },
+ "landing": {
+  "headline": "A ina za ka je idan al'amari ya yi tsanani?",
+  "lead": "Wuraren taruwa, asibitoci da tashoshin kashe gobara a Romania da OpenStreetMap ya sani. Duba tun kafin ka buƙata.",
+  "cards": [
+   [
+    "📍",
+    "Shirya tun da wuri",
+    "Zaɓi wurin haɗuwar iyali yanzu, kuma ka buɗe yankinka sau ɗaya domin wuraren su zauna a waya."
+   ],
+   [
+    "🚒",
+    "Asibitoci da tashoshin kashe gobara",
+    "Matata daban-daban, kwatance da dannawa ɗaya."
+   ]
+  ],
+  "faq": [
+   [
+    "Shin an haɗa mafakun kare farar hula na hukuma?",
+    "A'a. Ba a haɗa jerin hukuma ba tukuna kuma OpenStreetMap yana da kaɗan ƙwarai. Tambayi ofishin garinku ko hukumar agajin gaggawa ta gunduma."
+   ]
+  ]
+ },
+ "notice": "Gaggawa: kira 112. Taswirar ba ta cika ba kuma ba ta maye gurbin umarnin hukuma (RO-Alert).",
+ "values": {
+  "yes": "eh",
+  "assembly_point": "wurin taruwa",
+  "hospital": "asibiti",
+  "fire_station": "tashar kashe gobara"
+ },
+ "filters": {
+  "adunare": "Wuraren taruwa",
+  "spital": "🏥 Asibitoci",
+  "pompieri": "🚒 Tashoshin kashe gobara"
+ }
+}

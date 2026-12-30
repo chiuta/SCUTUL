@@ -1,0 +1,50 @@
+{
+ "tagline": "meesha loo tago xaalad degdeg ah",
+ "singular": "Goob degdeg",
+ "fields": {
+  "emergency": "Degdeg",
+  "amenity": "Nooca",
+  "opening_hours": "Saacadaha",
+  "phone": "Telefoon",
+  "operator": "Hawlwadeenka"
+ },
+ "reports": {
+  "ok": "✅ Halkaas ayuu yaal",
+  "blocked": "🚧 Lama gaari karo",
+  "missing": "❌ Halkaas ma yaal"
+ },
+ "landing": {
+  "headline": "Xaggee aadaa marka ay muhiim tahay?",
+  "lead": "Goobaha isu imaatinka, cisbitaallada iyo saldhigyada dab-damiska ee Romania ee OpenStreetMap ogtahay. Eeg kahor intaadan u baahan.",
+  "cards": [
+   [
+    "📍",
+    "Sii diyaari",
+    "Hadda dooro meel qoysku ku kulmo, hal mar fur aaggaaga si ay barahaasi telefoonka ugu hadhaan."
+   ],
+   [
+    "🚒",
+    "Cisbitaallo iyo saldhigyada dab-damiska",
+    "Shaandhooyin gooni ah, jihayn hal taabasho ah."
+   ]
+  ],
+  "faq": [
+   [
+    "Hoyga rasmiga ah ee difaaca shacabka ma ku jiraa?",
+    "Maya. Liiska rasmiga ah weli laguma darin, OpenStreetMap-na wax aad u yar ayay haysaa. Weydii xarunta degmadaada ama kormeerka xaaladaha degdegga ee gobolka."
+   ]
+  ]
+ },
+ "notice": "Xaalad degdeg ah: wac 112. Khariidaddu ma dhammaystirna, mana beddesho tilmaamaha rasmiga ah (RO-Alert).",
+ "values": {
+  "yes": "haa",
+  "assembly_point": "goob isu imaatin",
+  "hospital": "cisbitaal",
+  "fire_station": "saldhig dab-damis"
+ },
+ "filters": {
+  "adunare": "Goobaha isu imaatinka",
+  "spital": "🏥 Cisbitaallo",
+  "pompieri": "🚒 Saldhigyada dab-damiska"
+ }
+}

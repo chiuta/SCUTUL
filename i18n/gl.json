@@ -1,0 +1,50 @@
+{
+ "tagline": "onde ir nunha emerxencia",
+ "singular": "Lugar de emerxencia",
+ "fields": {
+  "emergency": "Emerxencia",
+  "amenity": "Tipo",
+  "opening_hours": "Horario",
+  "phone": "Teléfono",
+  "operator": "Operador"
+ },
+ "reports": {
+  "ok": "✅ Está alí",
+  "blocked": "🚧 Non accesible",
+  "missing": "❌ Non está"
+ },
+ "landing": {
+  "headline": "A onde ir cando importa?",
+  "lead": "Puntos de reunión, hospitais e parques de bombeiros de Romanía coñecidos por OpenStreetMap. Míraos antes de que os precises.",
+  "cards": [
+   [
+    "📍",
+    "Prepárate con antelación",
+    "Escolle agora un punto de encontro familiar e abre a túa zona unha vez para que os puntos queden no teléfono."
+   ],
+   [
+    "🚒",
+    "Hospitais e parques de bombeiros",
+    "Filtros separados, indicacións cun toque."
+   ]
+  ],
+  "faq": [
+   [
+    "Están incluídos os refuxios oficiais de protección civil?",
+    "Non. A lista oficial aínda non está incluída e OpenStreetMap ten moi poucos. Pregunta no teu concello ou na inspección de emerxencias do condado."
+   ]
+  ]
+ },
+ "notice": "Emerxencia: chama ao 112. O mapa está incompleto e non substitúe as instrucións oficiais (RO-Alert).",
+ "values": {
+  "yes": "si",
+  "assembly_point": "punto de reunión",
+  "hospital": "hospital",
+  "fire_station": "parque de bombeiros"
+ },
+ "filters": {
+  "adunare": "Puntos de reunión",
+  "spital": "🏥 Hospitais",
+  "pompieri": "🚒 Parques de bombeiros"
+ }
+}

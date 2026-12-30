@@ -1,0 +1,50 @@
+{
+ "tagline": "wouhinner am Noutfall",
+ "singular": "Plaz fir den Noutfall",
+ "fields": {
+  "emergency": "Noutfall",
+  "amenity": "Typ",
+  "opening_hours": "Ëffnungszäiten",
+  "phone": "Telefon",
+  "operator": "Bedreiwer"
+ },
+ "reports": {
+  "ok": "✅ En ass do",
+  "blocked": "🚧 Net zougänglech",
+  "missing": "❌ Net do"
+ },
+ "landing": {
+  "headline": "Wouhi gitt Dir, wann et drop ukënnt?",
+  "lead": "Sammelplazen, Spideeler a Pompjeeskasären a Rumänien, déi an OpenStreetMap bekannt sinn. Kuckt no, ier Dir se braucht.",
+  "cards": [
+   [
+    "📍",
+    "Am Viraus preparéieren",
+    "Wielt elo en Treffpunkt fir d'Famill a maacht Är Géigend eemol op, sou datt d'Punkten um Telefon bleiwen."
+   ],
+   [
+    "🚒",
+    "Spideeler a Pompjeeskasären",
+    "Getrennt Filteren, Wee mat engem Tipp."
+   ]
+  ],
+  "faq": [
+   [
+    "Sinn déi offiziell Zivilschutz-Schutzraim dran?",
+    "Nee. Déi offiziell Lëscht ass nach net dran an OpenStreetMap huet der ganz wéineg. Frot bei Ärer Gemeng oder beim Noutfallinspektorat vum Kreis no."
+   ]
+  ]
+ },
+ "notice": "Noutfall: rufft den 112 un. D'Kaart ass onvollstänneg an ersetzt net déi offiziell Uweisungen (RO-Alert).",
+ "values": {
+  "yes": "jo",
+  "assembly_point": "Sammelplaz",
+  "hospital": "Spidol",
+  "fire_station": "Pompjeeskasär"
+ },
+ "filters": {
+  "adunare": "Sammelplazen",
+  "spital": "🏥 Spideeler",
+  "pompieri": "🚒 Pompjeeskasären"
+ }
+}
